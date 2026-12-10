@@ -8,7 +8,7 @@
 Array, Math, Dynamic Programming, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** 22 ms
+- **Runtime:** 19 ms
 - **Memory:** 81.8 MB
 
 ---
