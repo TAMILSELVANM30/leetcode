@@ -8,8 +8,8 @@
 Array, Math, Sliding Window, Enumeration, Number Theory
 
 ### 🚀 Performance
-- **Runtime:** 5 ms
-- **Memory:** 43.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
