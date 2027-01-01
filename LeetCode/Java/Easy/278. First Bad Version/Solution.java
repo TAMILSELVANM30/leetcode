@@ -6,7 +6,7 @@ public class Solution extends VersionControl {
     //solutoin is child class 
     // version control has the property of boolean that return true or false
     //we check it by using isBadVersion(version) and use binary serach to find teh first bad version 
- d   public int firstBadVersion(int n) {
+    public int firstBadVersion(int n) {
         int left=0, right=n;
         int ans=0;
         while(left<=right){
